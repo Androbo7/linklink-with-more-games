@@ -43,7 +43,13 @@
 		"ULTRAKILL": ["Revolver - Piercer", "Revolver - Marksman", "Revolver - Sharpshooter", "Revolver - Standard", "Revolver - Alternate"],
                 "TUNIC": ["Sword Upgrade", "Stick", "Sword"],
                 "Paper Mario: The Thousand-Year Door": ["Goombella"],
-                "CrossCode": ["Progressive All-Purpose Arms", "Progressive Defensive Arms", "Progressive Melee Arms", "Progressive Ranged Arms", "Progressive Special Arms", "Progressive Class-Based Arms", "Progressive Arms", "$Shuffle"]
+                "CrossCode": ["Progressive All-Purpose Arms", "Progressive Defensive Arms", "Progressive Melee Arms", "Progressive Ranged Arms", "Progressive Special Arms", "Progressive Class-Based Arms", "Progressive Arms", "$Shuffle"],
+                "Donkey Kong Country 2": ["Cartwheel"],
+                "Donkey Kong Toluca": ["Spin"],
+                "Kirby Nightmare in Dream Land": ["Sword", "Parasol", "$Shuffle"],
+                "Kirby Super Star": ["Sword", "Parasol", "Ninja", "$Shuffle"],
+                "Soul Blazer": ["Psycho Sword", "Critical Sword", "Recovery Sword", "The Soul Blade", "$Shuffle"],
+                "The Minish Cap": ["Progressive Sword"]
             }
         },
         {
@@ -74,7 +80,15 @@
                 "Metroid: Samus Returns": ["Screw Attack"],
                 "Metroid: Zero Mission": ["Screw Attack"],
                 "Super Metroid": ["Screw Attack"],
-                "Super Metroid Map Rando": ["ScrewAttack"]
+                "Super Metroid Map Rando": ["ScrewAttack"],
+                "Donkey Kong Country 2": ["Team Attack"],
+                "Donkey Kong Toluca": ["Team Attack"],
+                "Kirby Super Star": ["Yo-Yo"],
+                "Soul Blazer": ["Zantetsu Sword", "Spirit Sword", "$Shuffle"],
+                "The Minish Cap": ["Progressive Sword"],
+                "Kingdom Hearts": ["Scan"],
+                "Kingdom Hearts 2": ["Scan", "Aerial Recovery", "$Shuffle"],
+                "Kingdom Hearts Birth by Sleep": ["Aerial Recovery"]
             }
         },
         {
@@ -102,7 +116,15 @@
 		"ULTRAKILL": ["Feedbacker", "Knuckleblaster"],
                 "TUNIC": ["Shield"],
                 "Paper Mario: The Thousand-Year Door": ["Courage Shell"],
-                "CrossCode": ["Progressive All-Purpose Heads", "Progressive Defensive Heads", "Progressive Offensive Heads", "Progressive Heads", "Progressive All-Purpose Torsos", "Progressive Defensive Torsos", "Progressive Mixed Torsos", "Progressive Offensive Torsos", "Progressive Torsos", "Progressive Class-Based Torsos", "Progressive All-Purpose Legs", "Progressive Defensive Legs", "Progressive Offensive Legs", "Progressive Legs", "$Shuffle"]
+                "CrossCode": ["Progressive All-Purpose Heads", "Progressive Defensive Heads", "Progressive Offensive Heads", "Progressive Heads", "Progressive All-Purpose Torsos", "Progressive Defensive Torsos", "Progressive Mixed Torsos", "Progressive Offensive Torsos", "Progressive Torsos", "Progressive Class-Based Torsos", "Progressive All-Purpose Legs", "Progressive Defensive Legs", "Progressive Offensive Legs", "Progressive Legs", "$Shuffle"],
+                "Donkey Kong Toluca": ["Barrel Shield"],
+                "Kirby Nightmare in Dream Land": ["Needle"],
+                "Soul Blazer": ["Soul of Shield", "Shield Bracelet", "$Shuffle"],
+                "The Minish Cap": ["Progressive Shield"],
+                "Kingdom Hearts": ["Progressive Aero"],
+                "Kingdom Hearts 2": ["Reflect Element"],
+                "Kingdom Hearts Birth by Sleep": ["Aero", "Aerora", "Aeroga"],
+                "Kingdom Hearts RE Chain of Memories": ["Card Set Aero", "Sleight Aerora", "Sleight Aeroga"]
             }
         },
         {
@@ -135,11 +157,22 @@
                 "Metroid: Samus Returns": ["Plasma Beam"],
                 "Metroid: Zero Mission": ["Plasma Beam"],
                 "Super Metroid": ["Plasma Beam"],
-                "Super Metroid Map Rando": ["Plasma"]
+                "Super Metroid Map Rando": ["Plasma"],
+                "Kirby Nightmare in Dream Land": ["Fire", "Burning", "$Shuffle"],
+                "Kirby Super Star": ["Fire"],
+                "Soul Blazer": ["Flame Ball", "Flame Pillar", "Phoenix", "$Shuffle"],
+                "The Minish Cap": ["Fire Element", "Earth Element", "$Shuffle"],
+                "Pokemon Crystal": ["HM01 Cut"],
+                "Pokemon Emerald": ["HM01 Cut"],
+                "Pokemon Red and Blue": ["HM01 Cut"],
+                "Kingdom Hearts": ["Progressive Fire"],
+                "Kingdom Hearts 2": ["Fire Element"],
+                "Kingdom Hearts Birth by Sleep": ["Fire", "Fira", "Firaga"],
+                "Kingdom Hearts RE Chain of Memories": ["Card Set Fire", "Sleight Fira", "Sleight Firaga"]
             }
         },
         {
-            "count": 2,
+            "count": 3,
             "name": "Ice Magic",
             "linklink": {
                 "A Link Between Worlds": ["Ice Rod", "Ice Rod Upgrade"],
@@ -159,7 +192,16 @@
                 "Metroid: Samus Returns": ["Ice Beam"],
                 "Metroid: Zero Mission": ["Ice Beam"],
                 "Super Metroid": ["Ice Beam"],
-                "Super Metroid Map Rando": ["Ice"]
+                "Super Metroid Map Rando": ["Ice"],
+                "Kirby Nightmare in Dream Land": ["Ice", "Freeze", "$Shuffle"],
+                "Kirby Super Star": ["Ice"],
+                "Donkey Kong Country 2": ["Clapper"],
+                "Soul Blazer": ["Ice Armor"],
+                "The Minish Cap": ["Wind Element", "Water Element", "$Shuffle"],
+                "Kingdom Hearts": ["Progressive Blizzard"],
+                "Kingdom Hearts 2": ["Blizzard Element"],
+                "Kingdom Hearts Birth by Sleep": ["Blizzard", "Blizzara", "Blizzaga"],
+                "Kingdom Hearts RE Chain of Memories": ["Card Set Blizzard", "Sleight Blizzara", "Sleight Blizzaga"]
             }
         },
         {
@@ -184,7 +226,9 @@
                 "Metroid: Samus Returns": ["Wave Beam"],
                 "Metroid: Zero Mission": ["Wave Beam"],
                 "Super Metroid": ["Wave Beam"],
-                "Super Metroid Map Rando": ["Wave"]
+                "Super Metroid Map Rando": ["Wave"],
+                "Soul Blazer": ["Light Arrow"],
+                "The Minish Cap": ["Bow Butterfly"]
             }
         },
         {
@@ -210,7 +254,11 @@
                 "Ori and the Will of the Wisps": ["Bow", "Bow Efficiency"],
 		"ULTRAKILL": ["Nailgun - Attractor", "Nailgun - Overheat","Nailgun - JumpStart"],
                 "TUNIC": ["Gun"],
-                "Paper Mario: The Thousand-Year Door": ["Thunder Bolt"]
+                "Paper Mario: The Thousand-Year Door": ["Thunder Bolt"],
+                "Donkey Kong Country 2": ["Squitter", "Squawks", "$Shuffle"],
+                "Donkey Kong Toluca": ["Squitter", "Ellie", "Squawks", "$Shuffle"],
+                "Kirby Nightmare in Dream Land": ["Laser"],
+                "The Minish Cap": ["Progressive Bow"]
             }
         },
         {
@@ -233,7 +281,11 @@
                 "The Wind Waker": ["Boomerang"],
                 "ANIMAL WELL": ["Mock Disc", "Disc"],
                 "Ori and the Will of the Wisps": ["Shuriken", "Shuriken Efficiency"],
-                "Paper Mario: The Thousand-Year Door": ["Koops", "Thunder Rage"]
+                "Paper Mario: The Thousand-Year Door": ["Koops", "Thunder Rage"],
+                "Donkey Kong Toluca": ["Tracker Barrel"],
+                "Kirby Nightmare in Dream Land": ["Cutter"],
+                "Kirby Super Star": ["Cutter"],
+                "The Minish Cap": ["Progressive Boomerang"]
             }
         },
         {
@@ -269,7 +321,13 @@
                 "Metroid: Samus Returns": ["Bomb", "Power Bomb"],
                 "Metroid: Zero Mission": ["Bomb"],
                 "Super Metroid": ["Bomb", "Power Bomb"],
-                "Super Metroid Map Rando": ["Bombs", "PowerBomb"]
+                "Super Metroid Map Rando": ["Bombs", "PowerBomb"],
+                "Donkey Kong Country 2": ["Barrel Kannons", "Kong Barrels", "Controllable Barrels", "$Shuffle"],
+                "Donkey Kong Toluca": ["Barrel Cannon", "Ghost Barrel", "Barrel Switch", "$Shuffle"],
+                "Kirby Nightmare in Dream Land": ["Crash"],
+                "Kirby Super Star": ["Bomb", "Crash", "$Shuffle"],
+                "Soul Blazer": ["Spark Bomb", "Magic Flare", "Red-Hot Ball", "$Shuffle"],
+                "The Minish Cap": ["Bomb Bag", "Remote Bomb", "$Shuffle"]
             }
         },
         {
@@ -292,12 +350,17 @@
                 "The Wind Waker": ["Wind Waker"],
                 "ANIMAL WELL": ["Animal Flute"],
                 "Paper Mario: The Thousand-Year Door": ["Sleepy Sheep"],
-                "Pokemon Crystal": ["Poke Flute"],
-                "Pokemon Red and Blue": ["Poke Flute"]
+                "Pokemon Crystal": ["Poke Flute", "HM02 Fly"],
+                "Pokemon Red and Blue": ["Poke Flute", "HM02 Fly"],
+                "Pokemon Emerald": ["HM02 Fly"],
+                "Kirby Nightmare in Dream Land": ["Mike"],
+                "Kirby Super Star": ["Mike"],
+                "Soul Blazer": ["Harp String"],
+                "The Minish Cap": ["Ocarina"]
             }
         },
         {
-            "count": 1,
+            "count": 2,
             "name": "Armor Special",
             "linklink": {
                 "A Link to the Past": ["Cape"],
@@ -315,11 +378,17 @@
                 "TUNIC": ["DEF Offering"],
                 "Paper Mario: The Thousand-Year Door": ["Defend Plus", "Defend Plus P", "$Shuffle"],
                 "Metroid Prime": ["Phazon Suit"],
-                "Metroid: Zero Mission": ["Fully Powered Suit"]
+                "Metroid: Zero Mission": ["Fully Powered Suit"],
+                "Donkey Kong Country 2": ["Exclamation Barrels"],
+                "Donkey Kong Toluca": ["Invincibility Barrel"],
+                "Soul Blazer": ["Light Armor"],
+                "Kingdom Hearts": ["Leaf Bracer", "Second Chance", "Guard+Barrier", "$Shuffle"],
+                "Kingdom Hearts 2": ["Leaf Bracer", "Second Chance", "Guard", "$Shuffle"],
+                "Kingdom Hearts Birth by Sleep": ["Leaf Bracer", "Second Chance", "Renewal Barrier", "$Shuffle"]
             }
         },
         {
-            "count": 1,
+            "count": 2,
             "name": "Armor A",
             "linklink": {
                 "The Legend of Zelda": ["Blue Ring"],
@@ -341,11 +410,17 @@
                 "Metroid: Samus Returns": ["Gravity Suit"],
                 "Metroid: Zero Mission": ["Gravity Suit", "Fully Powered Suit"],
                 "Super Metroid": ["Gravity Suit"],
-                "Super Metroid Map Rando": ["Gravity"]
+                "Super Metroid Map Rando": ["Gravity"],
+                "Donkey Kong Country 2": ["Exclamation Barrels"],
+                "Donkey Kong Toluca": ["Invincibility Barrel"],
+                "Soul Blazer": ["Mystic Armor"],
+                "Kingdom Hearts": ["Leaf Bracer", "Second Chance", "Guard+Barrier", "$Shuffle"],
+                "Kingdom Hearts 2": ["Leaf Bracer", "Second Chance", "Guard", "$Shuffle"],
+                "Kingdom Hearts Birth by Sleep": ["Leaf Bracer", "Second Chance", "Renewal Barrier", "$Shuffle"]
             }
         },
         {
-            "count": 1,
+            "count": 2,
             "name": "Armor B",
             "linklink": {
                 "The Legend of Zelda": ["Red Ring"],
@@ -366,7 +441,11 @@
                 "Metroid: Samus Returns": ["Varia Suit"],
                 "Metroid: Zero Mission": ["Varia Suit"],
                 "Super Metroid": ["Varia Suit"],
-                "Super Metroid Map Rando": ["Varia"]
+                "Super Metroid Map Rando": ["Varia"],
+                "Soul Blazer": ["Elemental Mail"],
+                "Kingdom Hearts": ["Leaf Bracer", "Second Chance", "Guard+Barrier", "$Shuffle"],
+                "Kingdom Hearts 2": ["Leaf Bracer", "Second Chance", "Guard", "$Shuffle"],
+                "Kingdom Hearts Birth by Sleep": ["Leaf Bracer", "Second Chance", "Renewal Barrier", "$Shuffle"]
             }
         },
         {
@@ -396,7 +475,19 @@
                 "Metroid: Samus Returns": ["Charge Beam"],
                 "Metroid: Zero Mission": ["Charge Beam"],
                 "Super Metroid": ["Charge Beam"],
-                "Super Metroid Map Rando": ["Charge"]
+                "Super Metroid Map Rando": ["Charge"],
+                "Donkey Kong Country 2": ["Carry"],
+                "Donkey Kong Toluca": ["Carry"],
+                "Kirby Nightmare in Dream Land": ["Backdrop", "Throw", "$Shuffle"],
+                "Kirby Super Star": ["Suplex", "Fighter", "$Shuffle"],
+                "Soul Blazer": ["Power Bracelet", "Super Bracelet"],
+                "The Minish Cap": ["Power Bracelets"],
+                "Pokemon Crystal": ["HM04 Strength"],
+                "Pokemon Emerald": ["HM04 Strength"],
+                "Pokemon Red and Blue": ["HM04 Strength"],
+                "Kingdom Hearts": ["Progressive Gravity"],
+                "Kingdom Hearts Birth by Sleep": ["Zero Gravity", "Zero Gravira", "Zero Graviga"],
+                "Kingdom Hearts RE Chain of Memories": ["Card Set Gravity", "Sleight Gravira", "Sleight Graviga"]
             }
         },
         {
@@ -428,7 +519,8 @@
                 "Metroid Prime": ["Grapple Beam"],
                 "Metroid: Samus Returns": ["Grapple Beam"],
                 "Super Metroid": ["Grapple Beam"],
-                "Super Metroid Map Rando": ["Grapple"]
+                "Super Metroid Map Rando": ["Grapple"],
+                "The Minish Cap": ["Gust Jar"]
             }
         },
         {
@@ -452,9 +544,13 @@
                 "Ori and the Blind Forest": ["CleanWater"],
                 "Ori and the Will of the Wisps": ["Clean Water", "Water Dash", "Water Breath"],
                 "Paper Mario: The Thousand-Year Door": ["Boat", "Black Key (Boat)"],
-                "Pokemon Crystal": ["HM_WHIRLPOOL", "HM07 Waterfall", "HM03 Surf", "$Shuffle"],
-                "Pokemon Emerald": ["HM08 Dive", "HM07 Waterfall", "HM03 Surf", "$Shuffle"],
-                "Pokemon Red and Blue": ["HM03 Surf"]
+                "Pokemon Crystal": ["HM07 Waterfall", "HM03 Surf", "$Shuffle"],
+                "Pokemon Emerald": ["HM07 Waterfall", "HM03 Surf", "$Shuffle"],
+                "Pokemon Red and Blue": ["HM03 Surf"],
+                "Donkey Kong Country 2": ["Swim", "Enguarde", "$Shuffle"],
+                "Donkey Kong Toluca": ["Swim", "Enguarde", "$Shuffle"],
+                "Soul Blazer": ["Big House Main Mermaid with Gift", "Bubble Armor", "the Big Pearl"],
+                "The Minish Cap": ["Flippers", "Swim Butterfly"]
             }
         },
         {
@@ -472,7 +568,9 @@
                 "ANIMAL WELL": ["Slink"],
                 "Minecraft": ["Progressive Tools"],
                 "Ori and the Will of the Wisps": ["Hammer", "Melting Hammer"],
-                "Paper Mario: The Thousand-Year Door": ["Progressive Hammer"]
+                "Paper Mario: The Thousand-Year Door": ["Progressive Hammer"],
+                "Kirby Nightmare in Dream Land": ["Hammer"],
+                "Kirby Super Star": ["Hammer"]
             }
         },
         {
@@ -498,7 +596,13 @@
                 "The Wind Waker": ["Empty Bottle"],
                 "Minecraft": ["Bottles", "Bucket", "Brewing", "$Shuffle"],
                 "TUNIC": ["Potion Flask"],
-                "Paper Mario: The Thousand-Year Door": ["Honey Syrup", "Maple Syrup", "Jammin' Jelly", "Gradual Syrup", "$Shuffle"]
+                "Paper Mario: The Thousand-Year Door": ["Honey Syrup", "Maple Syrup", "Jammin' Jelly", "Gradual Syrup", "$Shuffle"],
+                "Kirby Super Star": ["Cook"],
+                "The Minish Cap": ["Bottle", "Dog Food", "$Shuffle"],
+                "Kingdom Hearts": ["Progressive Cure"],
+                "Kingdom Hearts 2": ["Cure Element"],
+                "Kingdom Hearts Birth by Sleep": ["Cure", "Cura", "Curaga"],
+                "Kingdom Hearts RE Chain of Memories": ["Card Set Cure", "Sleight Cura", "Sleight Curaga"]
             }
         },
         {
@@ -522,7 +626,13 @@
                 "Ori and the Will of the Wisps": ["Flap"],
                 "Outer Wilds": ["Signalscope"],
                 "TUNIC": ["Magic Wand"],
-                "Paper Mario: The Thousand-Year Door": ["Ultra Stone", "Puni Orb", "$Shuffle"]
+                "Paper Mario: The Thousand-Year Door": ["Ultra Stone", "Puni Orb", "$Shuffle"],
+                "Soul Blazer": ["Red-Hot Stick", "Dream Rod", "$Shuffle"],
+                "The Minish Cap": ["Cane of Pacci"],
+                "Kingdom Hearts": ["Progressive Thunder"],
+                "Kingdom Hearts 2": ["Thunder Element"],
+                "Kingdom Hearts Birth by Sleep": ["Thunder", "Thundara", "Thundaga"],
+                "Kingdom Hearts RE Chain of Memories": ["Card Set Thunder", "Sleight Thundara", "Sleight Thundaga"]
             }
         },
         {
@@ -541,7 +651,10 @@
                 "Twilight Princess": ["Spinner"],
                 "ANIMAL WELL": ["Top"],
                 "Minecraft": ["Progressive Tools"],
-                "Paper Mario: The Thousand-Year Door": ["Earth Quake"]
+                "Paper Mario: The Thousand-Year Door": ["Earth Quake"],
+                "The Minish Cap": ["Mole Mitts", "Dig Butterfly"],
+                "Pokemon Crystal": ["TM08 Rock Smash"],
+                "Pokemon Emerald": ["HM06 Rock Smash"]
             }
         },
         {
@@ -565,7 +678,12 @@
                 "Metroid Prime": ["Boost Ball"],
                 "Metroid: Zero Mission": ["Speed Booster"],
                 "Super Metroid": ["Speed Booster"],
-                "Super Metroid Map Rando": ["SpeedBooster"]
+                "Super Metroid Map Rando": ["SpeedBooster"],
+                "Kirby Nightmare in Dream Land": ["Tornado", "Wheel", "$Shuffle"],
+                "Kirby Super Star": ["Wheel"],
+                "The Minish Cap": ["Pegasus Boots"],
+                "Kingdom Hearts 2": ["Quick Run"],
+                "Kingdom Hearts Birth by Sleep": ["Air Slide", "Ice Slide"]
             }
         },
         {
@@ -581,7 +699,8 @@
                 "The Wind Waker": ["Progressive Magic Meter"],
                 "Hollow Knight": ["VesselFragments", "$Shuffle"],
                 "TUNIC": ["MP Offering"],
-                "Paper Mario: The Thousand-Year Door": ["FP Plus"]
+                "Paper Mario: The Thousand-Year Door": ["FP Plus"],
+                "Soul Blazer": ["Magic Armor", "Magic Bell", "$Shuffle"]
             }
         },
         {
@@ -599,7 +718,14 @@
                 "Outer Wilds": ["Stranger Light Modulator"],
                 "TUNIC": ["Lantern"],
                 "Paper Mario: The Thousand-Year Door": ["Contact Lens"],
-                "CrossCode": ["Mine Detector"]
+                "CrossCode": ["Mine Detector"],
+                "Donkey Kong Country 2": ["Glimmer"],
+                "Kirby Nightmare in Dream Land": ["Light"],
+                "Soul Blazer": ["Soul of Light", "Soul of Reality", "$Shuffle"],
+                "The Minish Cap": ["Lantern"],
+                "Pokemon Crystal": ["HM05 Flash"],
+                "Pokemon Emerald": ["HM05 Flash"],
+                "Pokemon Red and Blue": ["HM05 Flash"]
             }
         },
         {
@@ -626,7 +752,9 @@
                 "Ship of Harkinian": ["Odd Mushroom"],
                 "Hollow Knight": ["Spore_Shroom"],
                 "TUNIC": ["Hero Relic - MP"],
-                "Paper Mario: The Thousand-Year Door": ["Mushroom", "Super Shroom", "Ultra Shroom", "Life Shroom", "$Shuffle"]
+                "Paper Mario: The Thousand-Year Door": ["Mushroom", "Super Shroom", "Ultra Shroom", "Life Shroom", "$Shuffle"],
+                "Soul Blazer": ["Mushroom Shoes"],
+                "The Minish Cap": ["Wakeup Mushroom"]
             }
         },
         {
@@ -659,7 +787,9 @@
                 "Super Metroid": ["X-Ray Scope"],
                 "Super Metroid Map Rando": ["XRayScope"],
                 "Pokemon Emerald": ["Devon Scope"],
-                "Pokemon Red and Blue": ["Silph Scope"]
+                "Pokemon Red and Blue": ["Silph Scope"],
+                "Donkey Kong Toluca": ["Parry"],
+                "Soul Blazer": ["A.Leaf", "Mole's Ribbon", "Soul Armor", "$Shuffle"]
             }
         },
         {
@@ -693,7 +823,13 @@
                 "Ori and the Will of the Wisps": ["Spear", "Sentry", "$Buffer_1", "$Shuffle"],
                 "Outer Wilds": ["Patches", "$Shuffle"],
                 "TUNIC": ["Pages 24-25 (Prayer)", "Pages 42-43 (Holy Cross)", "Pages 52-53 (Icebolt)", "$Shuffle"],
-                "Paper Mario: The Thousand-Year Door": ["Paper Mode", "Black Key (Paper)"]
+                "Paper Mario: The Thousand-Year Door": ["Paper Mode", "Black Key (Paper)"],
+                "Kirby Nightmare in Dream Land": ["Beam", "Spark", "$Shuffle"],
+                "Kirby Super Star": ["Beam", "Paint", "Copy", "Plasma", "$Shuffle"],
+                "Soul Blazer": ["Tornado", "Rotator", "Thunder Ring", "Mermaid's Tears", "$Shuffle"],
+                "Kingdom Hearts": ["Progressive Stop"],
+                "Kingdom Hearts Birth by Sleep": ["Stop", "Stopra", "Stopga"],
+                "Kingdom Hearts RE Chain of Memories": ["Card Set Stop", "Sleight Stopra", "Sleight Stopga"]
             }
         },
         {
@@ -704,11 +840,14 @@
                 "Ship of Harkinian": ["Iron Boots"],
                 "Twilight Princess": ["Iron Boots"],
                 "The Wind Waker": ["Iron Boots"],
-                "Paper Mario: The Thousand-Year Door": ["Champ's Belt"]
+                "Paper Mario: The Thousand-Year Door": ["Champ's Belt"],
+                "Kirby Nightmare in Dream Land": ["Stone"],
+                "Kirby Super Star": ["Stone"],
+                "Soul Blazer": ["Iron Armor"]
             }
         },
         {
-            "count": 3,
+            "count": 4,
             "name": "Jump Upgrade",
             "linklink": {
                 "Links Awakening DX": ["Feather"],
@@ -723,18 +862,31 @@
                 "Metroid: Samus Returns": ["Space Jump"],
                 "Metroid: Zero Mission": ["Space Jump"],
                 "Super Metroid": ["Hi-Jump Boots", "Space Jump"],
-                "Super Metroid Map Rando": ["HiJump", "SpaceJump"]
+                "Super Metroid Map Rando": ["HiJump", "SpaceJump"],
+                "Donkey Kong Country 2": ["Rattly"],
+                "Donkey Kong Toluca": ["Water Bounce"],
+                "Kirby Nightmare in Dream Land": ["Hi-Jump"],
+                "Kingdom Hearts": ["High Jump"],
+                "Kingdom Hearts 2": ["High Jump"],
+                "Kingdom Hearts Birth by Sleep": ["High Jump", "Doubleflight"]
             }
         },
         {
-            "count": 1,
+            "count": 4,
             "name": "Glide",
             "linklink": {
                 "The Legend of Zelda - Oracle of Seasons": ["Progressive Feather"],
                 "The Wind Waker": ["Deku Leaf"],
                 "Ori and the Blind Forest": ["Glide"],
                 "Ori and the Will of the Wisps": ["Glide"],
-                "Paper Mario: The Thousand-Year Door": ["Plane Mode", "Black Key (Plane)"]
+                "Paper Mario: The Thousand-Year Door": ["Plane Mode", "Black Key (Plane)"],
+                "Donkey Kong Country 2": ["Helicopter Spin"],
+                "Donkey Kong Toluca": ["Helicopter Spin"],
+                "Kirby Super Star": ["Wing"],
+                "The Minish Cap": ["Roc's Cape"],
+                "Kingdom Hearts": ["Progressive Glide"],
+                "Kingdom Hearts 2": ["Glide"],
+                "Kingdom Hearts Birth by Sleep": ["Glide", "Fire Glide", "Superglide"]
             }
         },
         {
@@ -765,9 +917,11 @@
                 "Ship of Harkinian": ["Gerudo Membership Card"],
                 "The Wind Waker": ["Fill-Up Coupon"],
                 "Paper Mario: The Thousand-Year Door": ["Train Ticket", "Blimp Ticket", "$Shuffle"],
-                "Pokemon Crystal": ["Coin Case", "S.S. Ticket", "$Shuffle"],
-                "Pokemon Emerald": ["Coin Case", "S.S. Ticket", "$Shuffle"],
-                "Pokemon Red and Blue": ["Coin Case", "S.S. Ticket", "$Shuffle"]
+                "Pokemon Crystal": ["Coin Case", "Card Key", "$Shuffle"],
+                "Pokemon Emerald": ["Coin Case", "$Shuffle"],
+                "Pokemon Red and Blue": ["Coin Case", "Card Key", "$Shuffle"],
+                "Soul Blazer": ["a pass"],
+                "The Minish Cap": ["Carlov Medal"]
             }
         },
         {
@@ -784,7 +938,8 @@
                 "Ship of Harkinian": ["Deku Nut Bag", "Beans", "$Shuffle"],
                 "Skyward Sword": ["Small Seed Satchel", "Life Tree Seedling", "Progressive Pouch"],
                 "The Wind Waker": ["Delivery Bag", "Bait Bag", "Spoils Bag", "$Shuffle"],
-                "Paper Mario: The Thousand-Year Door": ["Strange Sack"]
+                "Paper Mario: The Thousand-Year Door": ["Strange Sack"],
+                "Soul Blazer": ["Delicious Seeds"]
             }
         },
         {
@@ -802,11 +957,13 @@
                 "Hollow Knight": ["World_Sense"],
                 "Minecraft": ["Spyglass"],
                 "Outer Wilds": ["Scout", "Imaging Rule", "$Shuffle"],
-                "Paper Mario: The Thousand-Year Door": ["The Letter \"p\"", "Ms. Mawz", "$Shuffle"]
+                "Paper Mario: The Thousand-Year Door": ["The Letter \"p\"", "Ms. Mawz", "$Shuffle"],
+                "Kirby Super Star": ["Mirror"],
+                "Soul Blazer": ["Red-Hot Mirror", "Soul of Detection", "$Shuffle"]
             }
         },
         {
-            "count": 2,
+            "count": 5,
             "name": "Letter",
             "linklink": {
                 "The Legend of Zelda": ["Letter", "Freebie Card"],
@@ -824,7 +981,15 @@
                     "Looting III Book", "$Shuffle"],
                 "TUNIC": ["Pages", "$Shuffle"],
                 "Paper Mario: The Thousand-Year Door": ["Old Letter", "Dubious Paper", "$Shuffle"],
-                "CrossCode": ["West Gaia Pass", "East Gaia Pass", "Mine Pass", "Maroon Cave Pass", "Pond Slums Pass", "Guild Pass", "Azure Archipelago Pass", "$Shuffle"]
+                "CrossCode": ["West Gaia Pass", "East Gaia Pass", "Mine Pass", "Maroon Cave Pass", "Pond Slums Pass", "Guild Pass", "Azure Archipelago Pass", "$Shuffle"],
+                "The Minish Cap": ["Jabber Nut", "Tingle Trophy", "$Shuffle"],
+                "Pokemon Crystal": ["S.S. Ticket"],
+                "Pokemon Emerald": ["S.S. Ticket"],
+                "Pokemon Red and Blue": ["S.S. Ticket"],
+                "Kingdom Hearts": ["Torn Page"],
+                "Kingdom Hearts 2": ["Torn Page"],
+                "Kingdom Hearts RE Chain of Memories": ["Key to Rewards Traverse Town", "Key to Rewards Castle Oblivion",
+                    "World Card 100 Acre Wood"]
             }
         },
         {
@@ -843,7 +1008,8 @@
                 "Hollow Knight": ["Hunter's_Journal"],
                 "Minecraft": ["Enchanting"],
                 "TUNIC": ["Pages", "$Shuffle"],
-                "Paper Mario: The Thousand-Year Door": ["Goldbob Guide", "Ragged Diary", "$Shuffle"]
+                "Paper Mario: The Thousand-Year Door": ["Goldbob Guide", "Ragged Diary", "$Shuffle"],
+                "The Minish Cap": ["Books"]
             }
         },
         {
@@ -866,7 +1032,11 @@
                 "Ori and the Will of the Wisps": ["200 Spirit Light"],
                 "TUNIC": ["Effigy"],
                 "Paper Mario: The Thousand-Year Door": ["Gold Bar", "Gold Bar x3", "$Shuffle"],
-                "CrossCode": ["Cursed Coin", "Macguffin Coin", "$Shuffle"]
+                "CrossCode": ["Cursed Coin", "Macguffin Coin", "$Shuffle"],
+                "Donkey Kong Country 2": ["Banana Extractinator"],
+                "Donkey Kong Toluca": ["Banana Extractinator"],
+                "Soul Blazer": ["Lucky Blade"],
+                "The Minish Cap": ["Big Wallet"]
             }
         },
         {
@@ -894,7 +1064,11 @@
                 "Ori and the Will of the Wisps": ["Health Fragment"],
                 "Outer Wilds": ["Oxygen Capacity Upgrade"],
                 "TUNIC": ["HP Offering", "Potion Flask", "Flask Shard", "$Shuffle"],
-                "Paper Mario: The Thousand-Year Door": ["HP Plus", "HP Plus P", "Whacka Bump", "Jelly Ultra"]
+                "Paper Mario: The Thousand-Year Door": ["HP Plus", "HP Plus P", "Whacka Bump", "Jelly Ultra"],
+                "Donkey Kong Country 2": ["Backup DK Barrel"],
+                "Donkey Kong Toluca": ["Backup DK Barrel"],
+                "Kirby Nightmare in Dream Land": ["Vitality"],
+                "The Minish Cap": ["Heart Container"]
             }
         },
         {
@@ -910,7 +1084,8 @@
                 "Outer Wilds": ["Fuel Capacity Upgrade", "Boost Duration Upgrade", "$Shuffle"],
                 "TUNIC": ["MP Offering", "MP Berry x2", "MP Berry x3"],
                 "Paper Mario: The Thousand-Year Door": ["Whacka Bump", "Life Shroom", "Ultra Shroom", "Jammin' Jelly", "Jelly Ultra", "Chuckola Cola", "$Shuffle"],
-                "CrossCode": ["SP Upgrade"]
+                "CrossCode": ["SP Upgrade"],
+                "Donkey Kong Country 2": ["1-Up Balloon"]
             }
         },
         {
@@ -919,11 +1094,14 @@
             "linklink": {
                 "Hollow Knight": ["Claw", "$Shuffle"],
                 "Ori and the Blind Forest": ["WallJump", "Climb"],
-                "Ori and the Will of the Wisps": ["Sticky"]
+                "Ori and the Will of the Wisps": ["Sticky"],
+                "Donkey Kong Country 2": ["Cling", "Climb", "$Shuffle"],
+                "Donkey Kong Toluca": ["Climb"],
+                "The Minish Cap": ["Grip Ring"]
             }
         },
         {
-            "count": 1,
+            "count": 3,
             "name": "Vehicle",
             "_comment": "Rename to mode of transportation or something",
             "linklink": {
@@ -948,7 +1126,12 @@
                 "Super Metroid Map Rando": ["Morph"],
                 "Pokemon Crystal": ["Bicycle"],
                 "Pokemon Emerald": ["Mach Bike"],
-                "Pokemon Red and Blue": ["Bicycle"]
+                "Pokemon Red and Blue": ["Bicycle"],
+                "Donkey Kong Country 2": ["Skull Kart"],
+                "Donkey Kong Toluca": ["Progressive Vehicle"],
+                "Kirby Nightmare in Dream Land": ["UFO"],
+                "Kirby Super Star": ["Jet"],
+                "Soul Blazer": ["a mobile key"]
             }
         },
         {
@@ -963,7 +1146,8 @@
                 "Ori and the Blind Forest": ["AbilityCell"],
                 "Ori and the Will of the Wisps": ["Shard Slot"],
                 "TUNIC": ["Card Slot", "$Buffer_3", "$Shuffle"],
-                "Paper Mario: The Thousand-Year Door": ["Ultra Stone", "HP Plus", "HP Plus P", "FP Plus", "FP Plus P", "Power Plus", "Power Plus P", "$Shuffle"]
+                "Paper Mario: The Thousand-Year Door": ["Ultra Stone", "HP Plus", "HP Plus P", "FP Plus", "FP Plus P", "Power Plus", "Power Plus P", "$Shuffle"],
+                "The Minish Cap": ["Progressive Spin Scroll", "Roll Attack", "Rock Breaker", "Sword Beam", "Peril Beam", "DownThrust", "$Shuffle"]
             }
         },
         {
@@ -974,28 +1158,41 @@
                 "Ori and the Blind Forest": ["Stomp"],
                 "Ori and the Will of the Wisps": ["Burrow"],
                 "Outer Wilds": ["Tornado Aerodynamic Adjustments", "Electrical Insulation"],
-                "Paper Mario: The Thousand-Year Door": ["Vivian"]
+                "Paper Mario: The Thousand-Year Door": ["Vivian"],
+                "Donkey Kong Toluca": ["Waterfall Barrel"],
+                "Pokemon Emerald": ["HM08 Dive"],
+                "Pokemon Crystal": ["HM_WHIRLPOOL"]
             }
         },
         {
-            "count": 2,
+            "count": 4,
             "name": "Charged Dash or Jump",
             "linklink": {
                 "Majora's Mask Recompiled": ["Deku Mask"],
                 "Hollow Knight": ["CDash", "$Shuffle"],
                 "Ori and the Blind Forest": ["ChargeJump"],
                 "Ori and the Will of the Wisps": ["Launch"],
-                "Paper Mario: The Thousand-Year Door": ["Charge", "Charge P", "$Shuffle"]
+                "Paper Mario: The Thousand-Year Door": ["Charge", "Charge P", "$Shuffle"],
+                "Donkey Kong Country 2": ["Rambi"],
+                "Donkey Kong Toluca": ["Rocket Barrel"],
+                "Kirby Nightmare in Dream Land": ["Ball"],
+                "The Minish Cap": ["Dash Attack"],
+                "Kingdom Hearts": ["Dodge Roll"],
+                "Kingdom Hearts 2": ["Dodge Roll"],
+                "Kingdom Hearts Birth by Sleep": ["Thunder Roll", "Firewheel"]
             }
         },
         {
-            "count": 1,
+            "count": 3,
             "name": "Magnet",
             "linklink": {
                 "A Hat in Time": ["Item Magnet Badge"],
                 "Hollow Knight": ["Gathering_Swarm"],
                 "Ori and the Will of the Wisps": ["Magnet"],
-                "CrossCode": ["Shock"]
+                "CrossCode": ["Shock"],
+                "Donkey Kong Toluca": ["Banana Radar"],
+                "Kingdom Hearts 2": ["Magnet Element"],
+                "Kingdom Hearts Birth by Sleep": ["Magnet", "Magnera", "Magnega"]
             }
         },
         {
@@ -1054,7 +1251,17 @@
                 "Outer Wilds": ["Frequencies", "Signals", "$Shuffle"],
                 "TUNIC": ["Keys", "Gold Questagon", "$Shuffle"],
                 "Paper Mario: The Thousand-Year Door": ["Castle Key", "Black Key (Plane)", "Black Key (Paper)", "Black Key (Tube)", "Black Key (Boat)", "Red Key", "Blue Key", "Grotto Key", "Station Key 1", "Station Key 2", "Elevator Key (Station)", "Card Key 1", "Card Key 2", "Card Key 3", "Card Key 4", "Elevator Key 1", "Elevator Key 2", "Storage Key 1", "House Key", "Palace Key", "Palace Key (Tower)", "$Shuffle"],
-                "CrossCode": ["Thief Key", "White Key", "Radiant Key", "Faj'ro Key", "Faj'ro Master Key", "Mine Key", "Mine Master Key", "Zir'vitar Key", "So'najiz Key", "Krys'kajo Key", "Kajo Master Key", "Old Dojo Key", "Encrypted Key", "Facility X Key", "Ku'lero Key", "Ku'lero Master Key", "Tremor Lab Key", "$Shuffle"]
+                "CrossCode": ["Thief Key", "White Key", "Radiant Key", "Faj'ro Key", "Faj'ro Master Key", "Mine Key", "Mine Master Key", "Zir'vitar Key", "So'najiz Key", "Krys'kajo Key", "Kajo Master Key", "Old Dojo Key", "Encrypted Key", "Facility X Key", "Ku'lero Key", "Ku'lero Master Key", "Tremor Lab Key", "$Shuffle"],
+                "Donkey Kong Country 2": ["Crocodile Cauldron Access", "$Buffer_1", "Krem Quay Access", "$Buffer_1", "Krazy Kremland Access", "$Buffer_1", "Gloomy Gulch Access", "$Buffer_1", "K. Rool's Keep Access", "$Buffer_1", "Lost World Access (Cauldron)", "$Buffer_1", "Lost World Access (Quay)", "$Buffer_1", "Lost World Access (Gulch)", "$Buffer_1", "Lost World Access (Kremland)", "$Buffer_1", "Lost World Access (Keep)", "$Shuffle"],
+                "Donkey Kong Toluca": ["Kremwood Forest Access", "$Buffer_2", "Mekanos Access", "$Buffer_2", "Cotton-Top Cove Access", "$Buffer_2", "K3 Access", "$Buffer_2", "Razor Ridge Access", "$Buffer_2", "Krematoa Access", "$Shuffle"],
+                "Kirby Nightmare in Dream Land": ["Orange Ocean Arena Key", "Yogurt Yard Arena Key", "Grape Garden Arena Key", "Butter Building Arena Key", "Ice Cream Island Arena Key", "Rainbow Resort Warp Station Key", "Orange Ocean Warp Station Key", "Yogurt Yard Warp Station Key", "Grape Garden Warp Station Key", "Butter Building Warp Station Key", "Ice Cream Island Warp Station Key", "Vegetable Valley Warp Station Key", "Orange Ocean Museum Key", "Yogurt Yard Museum Key", "Grape Garden Museum Key", "Butter Building Museum Key", "Ice Cream Island Museum Key", "Vegetable Valley Museum Key", "$Shuffle"],
+                "Kirby Super Star":  ["Halfmoon", "Mecheye", "Cavios", "Hotbeat", "Skyhigh", "Aqualiss", "Floria", "The Arena", "Milky Way Wishes", "The Great Cave Offensive", "Revenge of Meta Knight", "Gourmet Race", "Dyna Blade - Progressive Stage", "Dyna Blade - Extra 2", "Dyna Blade - Extra 1", "Dyna Blade", "Spring Breeze", "$Shuffle"],
+                "Soul Blazer": ["the VIP Card", "Platinum Card", "a door key", "Leo's brush", "G.Leaf", "Emblem A", "Emblem B", "Emblem C", "Emblem D", "Emblem E", "Emblem F", "Emblem G", "Emblem H", "$Shuffle"],
+                "The Minish Cap": ["Small Keys", "Big Keys", "Graveyard Key", "LonLon Key", "Gold Kinstones", "$Shuffle"],
+                "Kingdom Hearts 2": ["Disney Castle Key", "Ice Cream", "Membership Card", "Bone Fist", "Scimitar", "Battlefields of War", "$Shuffle"],
+                "Kingdom Hearts Birth by Sleep": ["Disney Town", "Mickey D-Link", "The Mysterious Tower", "Donald D-Link", "Goofy D-Link", "Radiant Garden", "Maleficent D-Link", "Never Land", "Mirage Arena", "Olympus Coliseum", "Zack D-Link", "$Shuffle"],
+                "Kingdom Hearts RE Chain of Memories": ["World Card Twilight Town", "Key to Rewards Twilight Town", "World Card Twilight Town", "Key to Rewards Twilight Town", "World Card Hollow Bastion", "Key to Rewards Hollow Bastion", "World Card Neverland", "Key to Rewards Neverland", "World Card Atlantica", "Key to Rewards Atlantica", "World Card Halloween Town", "Key to Rewards Halloween Town", "World Card Monstro", "Key to Rewards Monstro", "World Card Agrabah", "Key to Rewards Agrabah", "World Card Olympus Coliseum", "Key to Rewards Olympus Coliseum", "World Card Wonderland", "Key to Rewards Wonderland", "World Card Destiny Islands", "Key to Rewards Destiny Islands", "$Shuffle"],
+                "Kingdom Hearts": ["Hollow Bastion", "Neverland", "Atlantica", "Halloween Town", "Monstro", "Agrabah", "Olympus Coliseum", "Wonderland", "Destiny Islands", "$Shuffle"]
             }
         },
         {
@@ -1094,7 +1301,9 @@
                 "Outer Wilds": ["Nomai Warp Codes", "$Buffer_3", "Entanglement Rule", "$Buffer_3", "Shrine Door Codes",
                     "$Shuffle"],
                 "TUNIC": ["Torch", "Dath Stone"],
-                "CrossCode": ["Wave"]
+                "CrossCode": ["Wave"],
+                "Donkey Kong Country 2": ["Warp Barrels"],
+                "Donkey Kong Toluca": ["Warp Barrel"]
             }
         },
         {
@@ -1117,7 +1326,21 @@
                     "Ice Physics Trap", "Map Disable Trap", "Suit Puncture Trap", "Supernova Trap", "$Shuffle"],
 		"ULTRAKILL": ["Hard Damage", "Stamina Limiter", "Wall Jump Limiter", "Weapon Malfunction", "Radiant Aura", "Hands-Free Mode", "$Shuffle"],
                 "TUNIC": ["Fool Trap"],
-                "CrossCode": ["Laser of Doom Trap", "Drunk Trap", "Naked Trap", "Override Trap", "Forgetfulness Trap", "Bomb Trap", "Overload Trap", "Ice Cage Trap", "Poverty Trap", "Element Swap Trap", "Combo Breaker Trap", "Zoom Trap", "Zoom Out Trap", "SP Trap", "Landmark Trap", "Artless Trap", "Winded Trap", "Clumsy Trap", "Burglar's Rope Trap", "Full Course Trap", "Blocked Trap", "Death Trap", "Prepare to Hi Trap", "Failed Hack Trap", "Rotate Trap", "Full Rotate Trap", "Slip Trap", "Void Trap", "$Shuffle"]
+                "CrossCode": ["Laser of Doom Trap", "Drunk Trap", "Naked Trap", "Override Trap", "Forgetfulness Trap", "Bomb Trap", "Overload Trap", "Ice Cage Trap", "Poverty Trap", "Element Swap Trap", "Combo Breaker Trap", "Zoom Trap", "Zoom Out Trap", "SP Trap", "Landmark Trap", "Artless Trap", "Winded Trap", "Clumsy Trap", "Burglar's Rope Trap", "Full Course Trap", "Blocked Trap", "Death Trap", "Prepare to Hi Trap", "Failed Hack Trap", "Rotate Trap", "Full Rotate Trap", "Slip Trap", "Void Trap", "$Shuffle"],
+                "Donkey Kong Country 2": ["Damage Trap", "Ice Trap", "Honey Trap", "Freeze Trap", "Reverse Trap", "TNT Barrel Trap", "Instant Death Trap", "$Shuffle"],
+                "Kirby Nightmare in Dream Land": ["Sleep"],
+                "Kirby Super Star": ["Sleep"],
+                "The Minish Cap": ["Traps"]
+            }
+        },
+        {
+            "count": 6,
+            "name": "Summons",
+            "linklink": {
+                "Kingdom Hearts 2": ["Stitch", "Peter Pan", "Genie", "$Shuffle"],
+                "Kingdom Hearts Birth by Sleep": ["Experiment 626 D-Link", "Peter Pan D-Link", "$Shuffle"],
+                "Kingdom Hearts RE Chain of Memories": ["Card Set Tinker Bell", "Card Set Dumbo", "Card Set Bambi", "Card Set Genie", "Card Set Simba", "$Shuffle"],
+                "Kingdom Hearts": ["Tinker Bell", "Dumbo", "Bambi", "Genie", "Simba", "$Shuffle"]
             }
         }
     ]
