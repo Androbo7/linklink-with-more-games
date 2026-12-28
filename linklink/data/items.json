@@ -40,7 +40,9 @@
                 "Minecraft": ["Progressive Weapons"],
                 "Ori and the Will of the Wisps": ["Sword", "Rapid Sword", "$Buffer_1"],
                 "Outer Wilds": ["Translators", "$Shuffle"],
-                "TUNIC": ["Sword Upgrade", "Stick", "Sword"]
+                "TUNIC": ["Sword Upgrade", "Stick", "Sword"],
+                "Paper Mario: The Thousand-Year Door": ["Goombella"],
+                "CrossCode": ["Progressive All-Purpose Arms", "Progressive Defensive Arms", "Progressive Melee Arms", "Progressive Ranged Arms", "Progressive Special Arms", "Progressive Class-Based Arms", "Progressive Arms", "$Shuffle"]
             }
         },
         {
@@ -63,7 +65,14 @@
                 "Minecraft": ["Sharpness III Book"],
                 "Ori and the Will of the Wisps": ["Melting Sword"],
                 "Outer Wilds": ["Translators", "$Shuffle"],
-                "TUNIC": ["Sword Upgrade"]
+                "TUNIC": ["Sword Upgrade"],
+                "Paper Mario: The Thousand-Year Door": ["Flurry"],
+                "CrossCode": ["Disc of Insight", "Disc of Flora", "$Shuffle"],
+                "Metroid Fusion": ["Screw Attack"],
+                "Metroid: Samus Returns": ["Screw Attack"],
+                "Metroid: Zero Mission": ["Screw Attack"],
+                "Super Metroid": ["Screw Attack"],
+                "Super Metroid Map Rando": ["ScrewAttack"]
             }
         },
         {
@@ -88,7 +97,9 @@
                 "Hollow Knight": ["Baldur_Shell"],
                 "Minecraft": ["Shield"],
                 "Outer Wilds": ["Silent Running Mode"],
-                "TUNIC": ["Shield"]
+                "TUNIC": ["Shield"],
+                "Paper Mario: The Thousand-Year Door": ["Courage Shell"],
+                "CrossCode": ["Progressive All-Purpose Heads", "Progressive Defensive Heads", "Progressive Offensive Heads", "Progressive Heads", "Progressive All-Purpose Torsos", "Progressive Defensive Torsos", "Progressive Mixed Torsos", "Progressive Offensive Torsos", "Progressive Torsos", "Progressive Class-Based Torsos", "Progressive All-Purpose Legs", "Progressive Defensive Legs", "Progressive Offensive Legs", "Progressive Legs", "$Shuffle"]
             }
         },
         {
@@ -112,7 +123,15 @@
                 "Ori and the Will of the Wisps": ["Blaze", "Melting Blaze"],
                 "Outer Wilds": ["River Lowlands Painting Code", "Cinder Isles Painting Code", "Hidden Gorge Painting Code",
                     "$Shuffle"],
-                "TUNIC": ["Glass Cannon"]
+                "TUNIC": ["Glass Cannon"],
+                "Paper Mario: The Thousand-Year Door": ["Vivian"],
+                "CrossCode": ["Heat"],
+                "Metroid Fusion": ["Plasma Beam"],
+                "Metroid Prime": ["Plasma Beam", "Flamethrower", "Progressive Plasma Beam"],
+                "Metroid: Samus Returns": ["Plasma Beam"],
+                "Metroid: Zero Mission": ["Plasma Beam"],
+                "Super Metroid": ["Plasma Beam"],
+                "Super Metroid Map Rando": ["Plasma"]
             }
         },
         {
@@ -128,7 +147,15 @@
                 "A Hat in Time": ["Ice Hat", "Yarn"],
                 "Hollow Knight": ["Scream"],
                 "Minecraft": ["Resource Blocks"],
-                "TUNIC": ["Magic Dagger"]
+                "TUNIC": ["Magic Dagger"],
+                "Paper Mario: The Thousand-Year Door": ["Ice Storm"],
+                "CrossCode": ["Cold"],
+                "Metroid Fusion": ["Ice Beam", "Ice Missile", "Diffusion Missile"],
+                "Metroid Prime": ["Ice Beam", "Ice Spreader", "Progressive Ice Beam"],
+                "Metroid: Samus Returns": ["Ice Beam"],
+                "Metroid: Zero Mission": ["Ice Beam"],
+                "Super Metroid": ["Ice Beam"],
+                "Super Metroid Map Rando": ["Ice"]
             }
         },
         {
@@ -146,7 +173,14 @@
                 "Twilight Princess": ["Hawkeye"],
                 "The Wind Waker": ["Progressive Bow"],
                 "Minecraft": ["Infinity Book", "32 Arrows", "Single Arrow"],
-                "Ori and the Will of the Wisps": ["Melting Bow"]
+                "Ori and the Will of the Wisps": ["Melting Bow"],
+                "Paper Mario: The Thousand-Year Door": ["Shooting Star"],
+                "Metroid Fusion": ["Wave Beam"],
+                "Metroid Prime": ["Wave Beam", "Wavebuster", "Progressive Wave Beam"],
+                "Metroid: Samus Returns": ["Wave Beam"],
+                "Metroid: Zero Mission": ["Wave Beam"],
+                "Super Metroid": ["Wave Beam"],
+                "Super Metroid Map Rando": ["Wave"]
             }
         },
         {
@@ -170,7 +204,8 @@
                 "The Wind Waker": ["Progressive Bow", "Quiver Capacity Upgrade"],
                 "Minecraft": ["Archery"],
                 "Ori and the Will of the Wisps": ["Bow", "Bow Efficiency"],
-                "TUNIC": ["Gun"]
+                "TUNIC": ["Gun"],
+                "Paper Mario: The Thousand-Year Door": ["Thunder Bolt"]
             }
         },
         {
@@ -192,7 +227,8 @@
                 "Twilight Princess": ["Gale Boomerang"],
                 "The Wind Waker": ["Boomerang"],
                 "ANIMAL WELL": ["Mock Disc", "Disc"],
-                "Ori and the Will of the Wisps": ["Shuriken", "Shuriken Efficiency"]
+                "Ori and the Will of the Wisps": ["Shuriken", "Shuriken Efficiency"],
+                "Paper Mario: The Thousand-Year Door": ["Koops", "Thunder Rage"]
             }
         },
         {
@@ -215,12 +251,19 @@
                 "The Legend of Zelda - Spirit Tracks": ["Bombs (Progressive)"],
                 "Twilight Princess": ["Bomb Bag", "Giant Bomb Bag"],
                 "The Wind Waker": ["Bombs", "Bomb Bag Capacity Upgrade"],
-                "ANIMAL WELL": ["Remote", "F. Pack", "Firecrackers", "Firecracker Refill"],
+                "ANIMAL WELL": ["F. Pack", "Firecrackers", "Firecracker Refill", "$Shuffle"],
                 "A Hat in Time": ["Brewing Hat", "Yarn"],
                 "Ori and the Blind Forest": ["Grenade", "Grenade Efficiency"],
                 "Ori and the Will of the Wisps": ["Grenade"],
                 "Outer Wilds": ["Eject Button", "Breach Override Codes", "$Shuffle"],
-                "TUNIC": ["Bombs", "$Shuffle"]
+                "TUNIC": ["Bombs", "$Shuffle"],
+                "Paper Mario: The Thousand-Year Door": ["Bobbery", "Superbombomb"],
+                "Metroid Fusion": ["Bomb Data", "Power Bomb Data"],
+                "Metroid Prime": ["Morph Ball Bomb", "Power Bomb (Main)"],
+                "Metroid: Samus Returns": ["Bomb", "Power Bomb"],
+                "Metroid: Zero Mission": ["Bomb"],
+                "Super Metroid": ["Bomb", "Power Bomb"],
+                "Super Metroid Map Rando": ["Bombs", "PowerBomb"]
             }
         },
         {
@@ -241,7 +284,10 @@
                 "Skyward Sword": ["Goddess's Harp"],
                 "Twilight Princess": ["Spirit Flute"],
                 "The Wind Waker": ["Wind Waker"],
-                "ANIMAL WELL": ["Animal Flute"]
+                "ANIMAL WELL": ["Animal Flute"],
+                "Paper Mario: The Thousand-Year Door": ["Sleepy Sheep"],
+                "Pokemon Crystal": ["Poke Flute"],
+                "Pokemon Red and Blue": ["Poke Flute"]
             }
         },
         {
@@ -260,7 +306,10 @@
                 "Ori and the Blind Forest": ["Bash"],
                 "Ori and the Will of the Wisps": ["Bash"],
                 "Outer Wilds": ["Autopilot"],
-                "TUNIC": ["DEF Offering"]
+                "TUNIC": ["DEF Offering"],
+                "Paper Mario: The Thousand-Year Door": ["Defend Plus", "Defend Plus P", "$Shuffle"],
+                "Metroid Prime": ["Phazon Suit"],
+                "Metroid: Zero Mission": ["Fully Powered Suit"]
             }
         },
         {
@@ -278,7 +327,15 @@
                 "Minecraft": ["Progressive Armor"],
                 "Ori and the Will of the Wisps": ["Resilience"],
                 "Outer Wilds": ["Spacesuit", "Landing Camera"],
-                "TUNIC": ["DEF Offering"]
+                "TUNIC": ["DEF Offering"],
+                "Paper Mario: The Thousand-Year Door": ["Defend Plus", "Defend Plus P", "$Shuffle"],
+                "CrossCode": ["Progressive All-Purpose Heads", "Progressive Defensive Heads", "Progressive Offensive Heads", "Progressive Heads", "Progressive All-Purpose Torsos", "Progressive Defensive Torsos", "Progressive Mixed Torsos", "Progressive Offensive Torsos", "Progressive Torsos", "Progressive Class-Based Torsos", "Progressive All-Purpose Legs", "Progressive Defensive Legs", "Progressive Offensive Legs", "Progressive Legs", "$Shuffle"],
+                "Metroid Fusion": ["Gravity Suit"],
+                "Metroid Prime": ["Gravity Suit", "Phazon Suit"],
+                "Metroid: Samus Returns": ["Gravity Suit"],
+                "Metroid: Zero Mission": ["Gravity Suit", "Fully Powered Suit"],
+                "Super Metroid": ["Gravity Suit"],
+                "Super Metroid Map Rando": ["Gravity"]
             }
         },
         {
@@ -295,7 +352,15 @@
                 "The Legend of Zelda - Spirit Tracks": ["Engineer's Clothes"],
                 "Minecraft": ["Progressive Armor"],
                 "Outer Wilds": ["Velocity Matcher"],
-                "TUNIC": ["DEF Offering"]
+                "TUNIC": ["DEF Offering"],
+                "Paper Mario: The Thousand-Year Door": ["Defend Plus", "Defend Plus P", "$Shuffle"],
+                "CrossCode": ["Progressive All-Purpose Heads", "Progressive Defensive Heads", "Progressive Offensive Heads", "Progressive Heads", "Progressive All-Purpose Torsos", "Progressive Defensive Torsos", "Progressive Mixed Torsos", "Progressive Offensive Torsos", "Progressive Torsos", "Progressive Class-Based Torsos", "Progressive All-Purpose Legs", "Progressive Defensive Legs", "Progressive Offensive Legs", "Progressive Legs", "$Shuffle"],
+                "Metroid Fusion": ["Varia Suit"],
+                "Metroid Prime": ["Varia Suit"],
+                "Metroid: Samus Returns": ["Varia Suit"],
+                "Metroid: Zero Mission": ["Varia Suit"],
+                "Super Metroid": ["Varia Suit"],
+                "Super Metroid Map Rando": ["Varia"]
             }
         },
         {
@@ -317,7 +382,15 @@
                 "Minecraft": ["Progressive Resource Crafting"],
                 "Ori and the Will of the Wisps": ["Ancestral Light 1", "Ancestral Light 2"],
                 "Outer Wilds": ["Surface Integrity Scanner", "Ghost Matter Wavelength", "$Shuffle"],
-                "TUNIC": ["ATT Offering"]
+                "TUNIC": ["ATT Offering"],
+                "Paper Mario: The Thousand-Year Door": ["Power Plus", "Power Plus P", "$Shuffle"],
+                "Metroid Fusion": ["Charge Beam"],
+                "Metroid Prime": ["Charge Beam", "Charge Beam (Power)", "Charge Beam (Ice)", "Charge Beam (Wave)",
+                    "Charge Beam (Plasma)"],
+                "Metroid: Samus Returns": ["Charge Beam"],
+                "Metroid: Zero Mission": ["Charge Beam"],
+                "Super Metroid": ["Charge Beam"],
+                "Super Metroid Map Rando": ["Charge"]
             }
         },
         {
@@ -342,7 +415,13 @@
                 "A Hat in Time": ["Hookshot Badge"],
                 "Minecraft": ["Lead"],
                 "Ori and the Will of the Wisps": ["Grapple", "Ultra Grapple"],
-                "TUNIC": ["Magic Orb"]
+                "TUNIC": ["Magic Orb"],
+                "Paper Mario: The Thousand-Year Door": ["Koops"],
+                "ANIMAL WELL": ["Yoyo", "$Buffer_2", "$Shuffle"],
+                "Metroid Prime": ["Grapple Beam"],
+                "Metroid: Samus Returns": ["Grapple Beam"],
+                "Super Metroid": ["Grapple Beam"],
+                "Super Metroid Map Rando": ["Grapple"]
             }
         },
         {
@@ -364,7 +443,11 @@
                 "Twilight Princess": ["Zora Armor"],
                 "Hollow Knight": ["Swim", "Isma's_Tear"],
                 "Ori and the Blind Forest": ["CleanWater"],
-                "Ori and the Will of the Wisps": ["Clean Water", "Water Dash", "Water Breath"]
+                "Ori and the Will of the Wisps": ["Clean Water", "Water Dash", "Water Breath"],
+                "Paper Mario: The Thousand-Year Door": ["Boat", "Black Key (Boat)"],
+                "Pokemon Crystal": ["HM_WHIRLPOOL", "HM07 Waterfall", "HM03 Surf", "$Shuffle"],
+                "Pokemon Emerald": ["HM08 Dive", "HM07 Waterfall", "HM03 Surf", "$Shuffle"],
+                "Pokemon Red and Blue": ["HM03 Surf"]
             }
         },
         {
@@ -381,7 +464,8 @@
                 "The Wind Waker": ["Skull Hammer"],
                 "ANIMAL WELL": ["Slink"],
                 "Minecraft": ["Progressive Tools"],
-                "Ori and the Will of the Wisps": ["Hammer", "Melting Hammer"]
+                "Ori and the Will of the Wisps": ["Hammer", "Melting Hammer"],
+                "Paper Mario: The Thousand-Year Door": ["Progressive Hammer"]
             }
         },
         {
@@ -406,7 +490,8 @@
                 "Twilight Princess": ["Bottles", "$Shuffle"],
                 "The Wind Waker": ["Empty Bottle"],
                 "Minecraft": ["Bottles", "Bucket", "Brewing", "$Shuffle"],
-                "TUNIC": ["Potion Flask"]
+                "TUNIC": ["Potion Flask"],
+                "Paper Mario: The Thousand-Year Door": ["Honey Syrup", "Maple Syrup", "Jammin' Jelly", "Gradual Syrup", "$Shuffle"]
             }
         },
         {
@@ -424,12 +509,13 @@
                 "The Legend of Zelda - Spirit Tracks": ["Whirlwind"],
                 "Twilight Princess": ["Progressive Dominion Rod"],
                 "The Wind Waker": ["Progressive Picto Box"],
-                "ANIMAL WELL": ["B. Wand", "B.B. Wand"],
+                "ANIMAL WELL": ["Remote"],
                 "A Hat in Time": ["Projectile Badge"],
                 "Hollow Knight": ["DreamNails"],
                 "Ori and the Will of the Wisps": ["Flap"],
                 "Outer Wilds": ["Signalscope"],
-                "TUNIC": ["Magic Wand"]
+                "TUNIC": ["Magic Wand"],
+                "Paper Mario: The Thousand-Year Door": ["Ultra Stone", "Puni Orb", "$Shuffle"]
             }
         },
         {
@@ -447,7 +533,8 @@
                 "The Legend of Zelda - Spirit Tracks": ["Sand Wand"],
                 "Twilight Princess": ["Spinner"],
                 "ANIMAL WELL": ["Top"],
-                "Minecraft": ["Progressive Tools"]
+                "Minecraft": ["Progressive Tools"],
+                "Paper Mario: The Thousand-Year Door": ["Earth Quake"]
             }
         },
         {
@@ -465,7 +552,13 @@
                 "Hollow Knight": ["Cloak", "$Shuffle"],
                 "Ori and the Blind Forest": ["Dash"],
                 "Ori and the Will of the Wisps": ["Dash", "Extra Air Dash"],
-                "TUNIC": ["Anklet", "Hero's Laurels"]
+                "TUNIC": ["Anklet", "Hero's Laurels"],
+                "Paper Mario: The Thousand-Year Door": ["Tube Mode", "Black Key (Tube)"],
+                "Metroid Fusion": ["Speed Booster"],
+                "Metroid Prime": ["Boost Ball"],
+                "Metroid: Zero Mission": ["Speed Booster"],
+                "Super Metroid": ["Speed Booster"],
+                "Super Metroid Map Rando": ["SpeedBooster"]
             }
         },
         {
@@ -480,7 +573,8 @@
                 "Ship of Harkinian": ["Magic Meter"],
                 "The Wind Waker": ["Progressive Magic Meter"],
                 "Hollow Knight": ["VesselFragments", "$Shuffle"],
-                "TUNIC": ["MP Offering"]
+                "TUNIC": ["MP Offering"],
+                "Paper Mario: The Thousand-Year Door": ["FP Plus"]
             }
         },
         {
@@ -496,7 +590,9 @@
                 "Hollow Knight": ["Lumafly_Lantern"],
                 "Ori and the Will of the Wisps": ["Flash", "Flash Efficiency"],
                 "Outer Wilds": ["Stranger Light Modulator"],
-                "TUNIC": ["Lantern"]
+                "TUNIC": ["Lantern"],
+                "Paper Mario: The Thousand-Year Door": ["Contact Lens"],
+                "CrossCode": ["Mine Detector"]
             }
         },
         {
@@ -506,7 +602,8 @@
                 "A Link to the Past": ["Magic Powder"],
                 "Links Awakening DX": ["Magic Powder"],
                 "The Legend of Zelda - Oracle of Ages": ["Fairy Powder"],
-                "SMZ3": ["Powder"]
+                "SMZ3": ["Powder"],
+                "Paper Mario: The Thousand-Year Door": ["Spite Pouch"]
             }
         },
         {
@@ -521,11 +618,12 @@
                 "SMZ3": ["Mushroom"],
                 "Ship of Harkinian": ["Odd Mushroom"],
                 "Hollow Knight": ["Spore_Shroom"],
-                "TUNIC": ["Hero Relic - MP"]
+                "TUNIC": ["Hero Relic - MP"],
+                "Paper Mario: The Thousand-Year Door": ["Mushroom", "Super Shroom", "Ultra Shroom", "Life Shroom", "$Shuffle"]
             }
         },
         {
-            "count": 4,
+            "count": 15,
             "name": "Key Items",
             "linklink": {
                 "A Link to the Past": ["Moon Pearl"],
@@ -546,7 +644,15 @@
                 "Minecraft": ["Dragon Egg Shard", "8 Netherite Scrap", "3 Ender Pearls"],
                 "Ori and the Blind Forest": ["GinsoKey", "ForlornKey", "HoruKey", "$Shuffle"],
                 "Outer Wilds": ["Warp Core Installation Manual", "Coordinates"],
-                "TUNIC": ["Red Questagon", "Green Questagon", "Blue Questagon", "Gold Questagon", "$Shuffle"]
+                "TUNIC": ["Red Questagon", "Green Questagon", "Blue Questagon", "Gold Questagon", "$Shuffle"],
+                "Paper Mario: The Thousand-Year Door": ["Sun Stone", "Moon Stone", "Skull Gem", "Star Key", "Necklace", "Gate Handle", "Wedding Ring", "Gallery Pot", "Vital Paper", "Briefcase", "Gold Ring", "Shell Earrings", "Blanket", "Cog", "$Shuffle"],
+                "CrossCode": ["Progressive Area Unlock", "Progressive Overworld Area Unlock", "Progressive Dungeon Unlock", "Green Leaf Shade", "Blue Ice Shade", "Yellow Sand Shade", "Red Flame Shade", "Green Seed Shade", "Purple Bolt Shade", "Azure Drop Shade", "Star Shade", "Meteor Shade", "Ancient Shade", "Broken Gauntlet", "Broken Shield", "Broken Sword", "Broken Deck", "Broken Chakram", "$Shuffle"],
+                "Metroid Prime": ["Scan Visor", "Thermal Visor", "X-Ray Visor", "Combat Visor", "$Shuffle"],
+                "Metroid: Samus Returns": ["Scan Pulse"],
+                "Super Metroid": ["X-Ray Scope"],
+                "Super Metroid Map Rando": ["XRayScope"],
+                "Pokemon Emerald": ["Devon Scope"],
+                "Pokemon Red and Blue": ["Silph Scope"]
             }
         },
         {
@@ -573,14 +679,14 @@
                 "Twilight Princess": ["Shadow Crystal", "Progressive Hidden Skill"],
                 "The Wind Waker": ["Wind's Requiem", "Command Melody", "Earth God's Lyric", "Wind God's Aria",
                     "Song of Passing", "$Shuffle"],
-                "ANIMAL WELL": ["Yoyo", "$Buffer_2", "$Shuffle"],
                 "A Hat in Time": ["Dweller Mask", "Time Stop Hat", "$Shuffle"],
                 "Hollow Knight": ["Great_Slash", "Dash_Slash", "Cyclone_Slash", "$Shuffle"],
                 "Minecraft": ["Infinity Book", "Silk Touch Book", "Channeling Book", "Piercing IV Book",
                     "Looting III Book", "$Shuffle"],
                 "Ori and the Will of the Wisps": ["Spear", "Sentry", "$Buffer_1", "$Shuffle"],
                 "Outer Wilds": ["Patches", "$Shuffle"],
-                "TUNIC": ["Pages 24-25 (Prayer)", "Pages 42-43 (Holy Cross)", "Pages 52-53 (Icebolt)", "$Shuffle"]
+                "TUNIC": ["Pages 24-25 (Prayer)", "Pages 42-43 (Holy Cross)", "Pages 52-53 (Icebolt)", "$Shuffle"],
+                "Paper Mario: The Thousand-Year Door": ["Paper Mode", "Black Key (Paper)"]
             }
         },
         {
@@ -590,7 +696,8 @@
                 "Ocarina of Time": ["Iron Boots"],
                 "Ship of Harkinian": ["Iron Boots"],
                 "Twilight Princess": ["Iron Boots"],
-                "The Wind Waker": ["Iron Boots"]
+                "The Wind Waker": ["Iron Boots"],
+                "Paper Mario: The Thousand-Year Door": ["Champ's Belt"]
             }
         },
         {
@@ -602,7 +709,14 @@
                 "The Legend of Zelda - Oracle of Seasons": ["Progressive Feather"],
                 "Hollow Knight": ["Monarch_Wings"],
                 "Ori and the Blind Forest": ["DoubleJump"],
-                "Ori and the Will of the Wisps": ["Double Jump", "Triple Jump", "Extra Double Jump"]
+                "Ori and the Will of the Wisps": ["Double Jump", "Triple Jump", "Extra Double Jump"],
+                "Paper Mario: The Thousand-Year Door": ["Progressive Boots"],
+                "ANIMAL WELL": ["B. Wand", "B.B. Wand"],
+                "Metroid Fusion": ["Space Jump"],
+                "Metroid: Samus Returns": ["Space Jump"],
+                "Metroid: Zero Mission": ["Space Jump"],
+                "Super Metroid": ["Hi-Jump Boots", "Space Jump"],
+                "Super Metroid Map Rando": ["HiJump", "SpaceJump"]
             }
         },
         {
@@ -612,7 +726,8 @@
                 "The Legend of Zelda - Oracle of Seasons": ["Progressive Feather"],
                 "The Wind Waker": ["Deku Leaf"],
                 "Ori and the Blind Forest": ["Glide"],
-                "Ori and the Will of the Wisps": ["Glide"]
+                "Ori and the Will of the Wisps": ["Glide"],
+                "Paper Mario: The Thousand-Year Door": ["Plane Mode", "Black Key (Plane)"]
             }
         },
         {
@@ -625,18 +740,27 @@
                 "Ship of Harkinian": ["Slingshot"],
                 "Skyward Sword": ["Progressive Slingshot"],
                 "Twilight Princess": ["Slingshot"],
-                "ANIMAL WELL": ["B. Ball"]
+                "ANIMAL WELL": ["B. Ball"],
+                "Paper Mario: The Thousand-Year Door": ["Coconut Bomb"],
+                "Metroid Fusion": ["Wide Beam"],
+                "Metroid: Samus Returns": ["Spazer Beam"],
+                "Super Metroid": ["Spazer"],
+                "Super Metroid Map Rando": ["Spazer"]
             }
         },
         {
-            "count": 1,
+            "count": 2,
             "name": "Membership Card",
             "linklink": {
                 "Ocarina of Time": ["Gerudo Membership Card"],
                 "The Legend of Zelda - Oracle of Seasons": ["Member's Card"],
                 "The Legend of Zelda - Phantom Hourglass": ["Member's Card (Progressive)"],
                 "Ship of Harkinian": ["Gerudo Membership Card"],
-                "The Wind Waker": ["Fill-Up Coupon"]
+                "The Wind Waker": ["Fill-Up Coupon"],
+                "Paper Mario: The Thousand-Year Door": ["Train Ticket", "Blimp Ticket", "$Shuffle"],
+                "Pokemon Crystal": ["Coin Case", "S.S. Ticket", "$Shuffle"],
+                "Pokemon Emerald": ["Coin Case", "S.S. Ticket", "$Shuffle"],
+                "Pokemon Red and Blue": ["Coin Case", "S.S. Ticket", "$Shuffle"]
             }
         },
         {
@@ -652,7 +776,8 @@
                 "The Legend of Zelda - Oracle of Seasons": ["Seed Satchel"],
                 "Ship of Harkinian": ["Deku Nut Bag", "Beans", "$Shuffle"],
                 "Skyward Sword": ["Small Seed Satchel", "Life Tree Seedling", "Progressive Pouch"],
-                "The Wind Waker": ["Delivery Bag", "Bait Bag", "Spoils Bag", "$Shuffle"]
+                "The Wind Waker": ["Delivery Bag", "Bait Bag", "Spoils Bag", "$Shuffle"],
+                "Paper Mario: The Thousand-Year Door": ["Strange Sack"]
             }
         },
         {
@@ -669,7 +794,8 @@
                 "The Wind Waker": ["Telescope", "Hero's Charm"],
                 "Hollow Knight": ["World_Sense"],
                 "Minecraft": ["Spyglass"],
-                "Outer Wilds": ["Scout", "Imaging Rule", "$Shuffle"]
+                "Outer Wilds": ["Scout", "Imaging Rule", "$Shuffle"],
+                "Paper Mario: The Thousand-Year Door": ["The Letter \"p\"", "Ms. Mawz", "$Shuffle"]
             }
         },
         {
@@ -689,11 +815,13 @@
                 "Hollow Knight": ["Collector's_Map"],
                 "Minecraft": ["Infinity Book", "Silk Touch Book", "Channeling Book", "Piercing IV Book",
                     "Looting III Book", "$Shuffle"],
-                "TUNIC": ["Pages", "$Shuffle"]
+                "TUNIC": ["Pages", "$Shuffle"],
+                "Paper Mario: The Thousand-Year Door": ["Old Letter", "Dubious Paper", "$Shuffle"],
+                "CrossCode": ["West Gaia Pass", "East Gaia Pass", "Mine Pass", "Maroon Cave Pass", "Pond Slums Pass", "Guild Pass", "Azure Archipelago Pass", "$Shuffle"]
             }
         },
         {
-            "count": 1,
+            "count": 2,
             "name": "Book",
             "linklink": {
                 "The Legend of Zelda": ["Book of Magic"],
@@ -707,7 +835,8 @@
                 "Twilight Princess": ["Progressive Sky Book"],
                 "Hollow Knight": ["Hunter's_Journal"],
                 "Minecraft": ["Enchanting"],
-                "TUNIC": ["Pages", "$Shuffle"]
+                "TUNIC": ["Pages", "$Shuffle"],
+                "Paper Mario: The Thousand-Year Door": ["Goldbob Guide", "Ragged Diary", "$Shuffle"]
             }
         },
         {
@@ -728,7 +857,9 @@
                 "Minecraft": ["8 Emeralds", "4 Emeralds", "8 Gold Ore", "4 Diamond Ore", "$Shuffle"],
                 "Ori and the Blind Forest": ["EX200", "EX100"],
                 "Ori and the Will of the Wisps": ["200 Spirit Light"],
-                "TUNIC": ["Effigy"]
+                "TUNIC": ["Effigy"],
+                "Paper Mario: The Thousand-Year Door": ["Gold Bar", "Gold Bar x3", "$Shuffle"],
+                "CrossCode": ["Cursed Coin", "Macguffin Coin", "$Shuffle"]
             }
         },
         {
@@ -755,7 +886,8 @@
                 "Ori and the Blind Forest": ["HealthCell"],
                 "Ori and the Will of the Wisps": ["Health Fragment"],
                 "Outer Wilds": ["Oxygen Capacity Upgrade"],
-                "TUNIC": ["HP Offering", "Potion Flask", "Flask Shard", "$Shuffle"]
+                "TUNIC": ["HP Offering", "Potion Flask", "Flask Shard", "$Shuffle"],
+                "Paper Mario: The Thousand-Year Door": ["HP Plus", "HP Plus P", "Whacka Bump", "Jelly Ultra"]
             }
         },
         {
@@ -769,7 +901,9 @@
                 "Ori and the Blind Forest": ["EnergyCell"],
                 "Ori and the Will of the Wisps": ["Energy Fragment"],
                 "Outer Wilds": ["Fuel Capacity Upgrade", "Boost Duration Upgrade", "$Shuffle"],
-                "TUNIC": ["MP Offering", "MP Berry x2", "MP Berry x3"]
+                "TUNIC": ["MP Offering", "MP Berry x2", "MP Berry x3"],
+                "Paper Mario: The Thousand-Year Door": ["Whacka Bump", "Life Shroom", "Ultra Shroom", "Jammin' Jelly", "Jelly Ultra", "Chuckola Cola", "$Shuffle"],
+                "CrossCode": ["SP Upgrade"]
             }
         },
         {
@@ -796,7 +930,18 @@
                 "A Hat in Time": ["Scooter Badge"],
                 "Hollow Knight": ["Tram_Pass"],
                 "Minecraft": ["Saddle"],
-                "Outer Wilds": ["Launch Codes"]
+                "Outer Wilds": ["Launch Codes"],
+                "Paper Mario: The Thousand-Year Door": ["Yoshi"],
+                "SMZ3": ["Morph"],
+                "Metroid Fusion": ["Morph Ball"],
+                "Metroid Prime": ["Morph Ball"],
+                "Metroid: Samus Returns": ["Morph Ball"],
+                "Metroid: Zero Mission": ["Morph Ball"],
+                "Super Metroid": ["Morph Ball"],
+                "Super Metroid Map Rando": ["Morph"],
+                "Pokemon Crystal": ["Bicycle"],
+                "Pokemon Emerald": ["Mach Bike"],
+                "Pokemon Red and Blue": ["Bicycle"]
             }
         },
         {
@@ -810,7 +955,8 @@
                 "Hollow Knight": ["CharmNotches"],
                 "Ori and the Blind Forest": ["AbilityCell"],
                 "Ori and the Will of the Wisps": ["Shard Slot"],
-                "TUNIC": ["Card Slot", "$Buffer_3", "$Shuffle"]
+                "TUNIC": ["Card Slot", "$Buffer_3", "$Shuffle"],
+                "Paper Mario: The Thousand-Year Door": ["Ultra Stone", "HP Plus", "HP Plus P", "FP Plus", "FP Plus P", "Power Plus", "Power Plus P", "$Shuffle"]
             }
         },
         {
@@ -820,7 +966,8 @@
                 "Hollow Knight": ["Dive", "$Shuffle"],
                 "Ori and the Blind Forest": ["Stomp"],
                 "Ori and the Will of the Wisps": ["Burrow"],
-                "Outer Wilds": ["Tornado Aerodynamic Adjustments", "Electrical Insulation"]
+                "Outer Wilds": ["Tornado Aerodynamic Adjustments", "Electrical Insulation"],
+                "Paper Mario: The Thousand-Year Door": ["Vivian"]
             }
         },
         {
@@ -830,7 +977,8 @@
                 "Majora's Mask Recompiled": ["Deku Mask"],
                 "Hollow Knight": ["CDash", "$Shuffle"],
                 "Ori and the Blind Forest": ["ChargeJump"],
-                "Ori and the Will of the Wisps": ["Launch"]
+                "Ori and the Will of the Wisps": ["Launch"],
+                "Paper Mario: The Thousand-Year Door": ["Charge", "Charge P", "$Shuffle"]
             }
         },
         {
@@ -839,7 +987,8 @@
             "linklink": {
                 "A Hat in Time": ["Item Magnet Badge"],
                 "Hollow Knight": ["Gathering_Swarm"],
-                "Ori and the Will of the Wisps": ["Magnet"]
+                "Ori and the Will of the Wisps": ["Magnet"],
+                "CrossCode": ["Shock"]
             }
         },
         {
@@ -896,7 +1045,9 @@
                     "SwampKeyStone", "ForlornKeyStone", "MistyKeyStone", "SorrowKeyStone", "$Shuffle"],
                 "Ori and the Will of the Wisps": ["Keystone"],
                 "Outer Wilds": ["Frequencies", "Signals", "$Shuffle"],
-                "TUNIC": ["Keys", "Gold Questagon", "$Shuffle"]
+                "TUNIC": ["Keys", "Gold Questagon", "$Shuffle"],
+                "Paper Mario: The Thousand-Year Door": ["Castle Key", "Black Key (Plane)", "Black Key (Paper)", "Black Key (Tube)", "Black Key (Boat)", "Red Key", "Blue Key", "Grotto Key", "Station Key 1", "Station Key 2", "Elevator Key (Station)", "Card Key 1", "Card Key 2", "Card Key 3", "Card Key 4", "Elevator Key 1", "Elevator Key 2", "Storage Key 1", "House Key", "Palace Key", "Palace Key (Tower)", "$Shuffle"],
+                "CrossCode": ["Thief Key", "White Key", "Radiant Key", "Faj'ro Key", "Faj'ro Master Key", "Mine Key", "Mine Master Key", "Zir'vitar Key", "So'najiz Key", "Krys'kajo Key", "Kajo Master Key", "Old Dojo Key", "Encrypted Key", "Facility X Key", "Ku'lero Key", "Ku'lero Master Key", "Tremor Lab Key", "$Shuffle"]
             }
         },
         {
@@ -935,7 +1086,8 @@
                     "Inkwater Marsh TP", "Glades TP", "Luma Boss TP", "Inner Ruins TP", "Shriek TP", "$Shuffle"],
                 "Outer Wilds": ["Nomai Warp Codes", "$Buffer_3", "Entanglement Rule", "$Buffer_3", "Shrine Door Codes",
                     "$Shuffle"],
-                "TUNIC": ["Torch", "Dath Stone"]
+                "TUNIC": ["Torch", "Dath Stone"],
+                "CrossCode": ["Wave"]
             }
         },
         {
@@ -956,7 +1108,8 @@
                 "Minecraft": ["Bee Trap"],
                 "Outer Wilds": ["Ship Damage Trap", "Audio Trap", "Nap Trap", "Ship Damage Trap", "HUD Corruption Trap",
                     "Ice Physics Trap", "Map Disable Trap", "Suit Puncture Trap", "Supernova Trap", "$Shuffle"],
-                "TUNIC": ["Fool Trap"]
+                "TUNIC": ["Fool Trap"],
+                "CrossCode": ["Laser of Doom Trap", "Drunk Trap", "Naked Trap", "Override Trap", "Forgetfulness Trap", "Bomb Trap", "Overload Trap", "Ice Cage Trap", "Poverty Trap", "Element Swap Trap", "Combo Breaker Trap", "Zoom Trap", "Zoom Out Trap", "SP Trap", "Landmark Trap", "Artless Trap", "Winded Trap", "Clumsy Trap", "Burglar's Rope Trap", "Full Course Trap", "Blocked Trap", "Death Trap", "Prepare to Hi Trap", "Failed Hack Trap", "Rotate Trap", "Full Rotate Trap", "Slip Trap", "Void Trap", "$Shuffle"]
             }
         }
     ]
